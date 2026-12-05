@@ -4,6 +4,8 @@
 **Collaborative Research:** Claude Fable 5.1, Claude Haiku 4.5  
 **Date:** October 2, 2026
 
+> **Status note.** This is the initial position paper and is kept as written. Its wording that the architecture "solves" the problem (the "Problem solved" line and the Conclusion) is not supported. This repository is research only, with no running system. The experimental work has not borne out the strong claim, and `ARCHITECTURE.md` still lists the interpretation and validation layers as missing. See "Known Issues" and "Evidence so far" in the README.
+
 ---
 
 ## Executive Summary
