@@ -103,6 +103,26 @@ code implements, partially implements, or leaves out.
 
 ---
 
+## Terms, document map and license
+
+**Terms.** "P3.2" is the label this work carries from the white paper, where it names the preemption-learning item among the governance layers of the stack (`docs/white-paper-v1.md`, the open question near line 762), and where trap events "arrive from the kernel in the P3.2 schema" (`docs/relational-schema.md`). This repo does not define it further. The white paper writes the stack as STACK and the Role block above writes it as ≡TACK; this repo does not define the stack beyond that.
+
+**Results are synthetic.** Every measured result cited here comes from scripted agents and synthetic traces in `experimental`. Nothing has run on real traffic (`docs/program-priced-accountable-limiting.md`).
+
+**Document map.** "Last changed" is the date of the last commit that touched the file (git, checked 2026-12-09). "Status" is what the file says of itself.
+
+| File | Last changed | Status |
+|---|---|---|
+| `RESEARCH_QUESTIONS.md`, `CRITIQUE.md`, `COMMENTARY.md`, `ARCHITECTURE.md` | 2026-10-01 | Early framing documents, not edited since; ARCHITECTURE.md still lists the interpretation and validation layers as missing |
+| `docs/white-paper-v1.md` | 2026-12-05 | Initial position paper kept as written; its "solves" wording is not supported (status note at its top) |
+| `docs/asymmetric-authority-safety.md`, `docs/interpretation-layer-design.md`, `docs/relational-schema.md`, `experiments/*.md`, `implementation/*.md` | 2026-10-14 | Reconciliation notes against the prototype, as of that date |
+| `docs/program-priced-accountable-limiting.md`, `docs/HANDOFF-2026-10-15.md` | 2026-10-15 | Pre-registered research program and handoff note |
+| `PUSH_TO_GITHUB.md` | 2026-10-01 | Publishing setup notes only |
+
+**License.** Apache License 2.0 (`LICENSE`, `NOTICE`). Copyright 2026 William N. King.
+
+---
+
 ## Core Insight
 
 The interesting contribution is NOT a database architecture.
