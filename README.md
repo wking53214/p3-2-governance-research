@@ -3,7 +3,7 @@
 **Status:** Experimental Research Proposal  
 **Author:** William N. King  
 **Collaborators:** Claude Fable 5.1, Claude Haiku 4.5  
-**Last Updated:** October 14, 2026
+**Last Updated:** December 9, 2026 (README claims checked and corrected; the research content is as of October 14, 2026 unless a line says otherwise)
 
 ---
 
@@ -120,7 +120,7 @@ If it doesn't, the research clarifies where and why.
 The three questions have been worked in the `experimental` repository (github.com/wking53214/experimental; PR #5, merged to its `main` on 2026-10-14), with criteria and predictions written down for each round. How far git can show they were written first (corrected 2026-11-18): the first six scorecard criteria were committed before they were scored, and rounds 12, 13 and 14 each committed their predictions before the run was launched. For rounds 4 to 11 and for criterion 10, `experimental`'s own red-team record (`docs/RED_TEAM.md` there, finding P1) says the order cannot be shown from git: predictions, code and results share a commit, or the run had started before the predictions were committed. Where things stand:
 
 - **A. Detection.** Statistical detection on real telemetry cries wolf: false alarms spend the tightening budget before real trouble arrives (criteria 3 and 4 fail). Enforcement events as the signal work for runaways and bounded attackers, but no trap-count rule separates a legitimately wide-tailed agent from a mild runaway. See `docs/interpretation-layer-design.md`.
-- **B. Adaptation.** The one-way ratchet holds under fuzzing, soak runs, twelve rounds of trace replays and a six-reviewer red team (two real enforcement fixes came out of it): automation never loosened a limit, every change is attributable, limits survive restarts and outside signals. The tightening budget caps both the damage an attacker can do through it (about 27% of a limit) and the benefit it buys (the same 27%). Taken apart against a two-way limiter, the cap and the interpretation rules do all the measured protecting; the one-way direction's measured benefit was a cold-start artefact and that claim is withdrawn. See `docs/asymmetric-authority-safety.md`, `experiments/adversarial-testbed.md`, `experimental/docs/RED_TEAM.md`.
+- **B. Adaptation.** The one-way ratchet holds under fuzzing, soak runs, fourteen rounds of trace replays (the count in `docs/HANDOFF-2026-10-15.md`; `experimental` has since added a fifteenth, run 2026-11-18) and a six-reviewer red team (two real enforcement fixes came out of it): automation never loosened a limit, every change is attributable, limits survive restarts and outside signals. The tightening budget caps both the damage an attacker can do through it (about 27% of a limit) and the benefit it buys (the same 27%). Taken apart against a two-way limiter, the cap and the interpretation rules do all the measured protecting; the one-way direction's measured benefit was a cold-start artefact and that claim is withdrawn. See `docs/asymmetric-authority-safety.md`, `experiments/adversarial-testbed.md`, `experimental/docs/RED_TEAM.md`.
 - **C. Validation.** Built as a canary A/B comparison in time currency with confidence bounds. It confirms gross harm within a few slices, marginal harm late, and benefit almost never at a 10% canary; it is blind to intent. Criterion 10 fails on confirmation speed and passes everything else. See `experiments/validation-framework.md`.
 
 **The claim, as revised.** The strong claim, that the system judges on its own when a limit should come down, was tested and did not hold. The project now claims bounded autonomy with human-gated loosening and validated tightening: human effort relocated to adjudication, not removed. Nothing has run on real traffic.
@@ -146,6 +146,8 @@ The three questions have been worked in the `experimental` repository (github.co
 
 ## Next Steps
 
+Status note, 2026-12-09: the three subsystems below were built as a prototype in `experimental` (see "Evidence so far" above and `docs/interpretation-layer-design.md`), so this list is the original statement of the questions, kept as written.
+
 The architecture proposal survives only if it can answer the three research questions:
 
 1. **Build a Detection subsystem** that identifies patterns without false positives
@@ -164,6 +166,6 @@ Questions, feedback, or critiques: see CRITIQUE.md as the model for rigorous dis
 
 ---
 
-**Document version:** Experimental v1  
+**Document version:** Experimental v1 (README edited 2026-11-19, 2026-12-05 and 2026-12-09)  
 **Repo status:** Research proposal, not production  
 **Approval required:** Before any deployment beyond research
