@@ -11,8 +11,8 @@
 
 - **What it is.** A research and writing repository: a proposal, critique and design notes for enforcement telemetry and asymmetric adaptive authority (autonomous tightening, human-gated loosening). Documents only, with no code and no tests here.
 - **Authority matrix.** None. It enforces, evaluates and records nothing. The prototype that tests the idea is the separate `experimental` repository, and its `docs/THEORY_ALIGNMENT.md` maps each claim here to what that code does.
-- **Does not own.** The prototype, the STACK kernel's P3.2 implementation, or any measured result (those live in `experimental`).
-- **Depends on / depended on by.** Nothing at runtime. Cross-references to files in `experimental` were checked on 2026-11-15 and exist (`docs/THEORY_ALIGNMENT.md`, `docs/LIMITATIONS.md`, `docs/RED_TEAM.md`).
+- **Does not own.** The prototype, the ≡TACK kernel's P3.2 implementation, or any measured result (those live in `experimental`).
+- **Depends on / depended on by.** Nothing at runtime. Cross-references to files in `experimental` were checked on 2026-12-09 and exist (`docs/THEORY_ALIGNMENT.md`, `docs/LIMITATIONS.md`, `docs/RED_TEAM.md`).
 - **Verified versus declared.** All claims here are declared. Measured evidence is in `experimental` and was not re-run for this README beyond that repository's own test run (see its README).
 
 Not run: no tests exist here.
@@ -78,7 +78,7 @@ p3-2-governance-research/
     └── technology-choices.md
 ```
 
-The five files and two folders below `docs/` that the tree above did not previously list were added 2026-11-15 from the directory listing; their contents were not re-reviewed for this README.
+The five files in `docs/` and the two folders `experiments/` and `implementation/` (both at the repo root, not below `docs/`) that the tree above did not previously list were added to the tree from the directory listing (the files themselves date from commit `fc2d351`, 2026-10-14); their contents were not re-reviewed for this README.
 
 The prototype that tests the asymmetric-authority rule lives in a separate repository,
 `wking53214/experimental`. Its `docs/THEORY_ALIGNMENT.md` maps each claim here to what the
